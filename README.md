@@ -1,6 +1,6 @@
 # IMPL Assignment Drawing: Drawing a Circle
 
-This assignment is about drawing a circle or an arbitrary .svg file on a whiteboard. A Universal Robots UR10e robot with a 3D printed Marker holder as a tool was used.
+This group assignment for the TUM practical course "Intelligent Machine Programming Lab" (IMPL) is about drawing a circle or an arbitrary .svg file on a whiteboard. A Universal Robots UR10e robot with a 3D printed Marker holder as a tool was used.
 
 ![setup.jpeg](setup.jpeg)
 
